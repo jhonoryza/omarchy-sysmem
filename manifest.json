@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "vm.sysmem",
   "name": "SysMem",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "author": "jhonoryza",
   "license": "MIT",
   "description": "Compact live RAM + AMD VRAM pressure in the bar with a click popup: gauges with used/free/total, swap/zram, top processes by RSS, and a 60-second RAM% sparkline",
@@ -23,7 +23,15 @@
       "refreshSeconds": 2
     },
     "schema": [
-      { "key": "refreshSeconds", "type": "integer", "label": "Refresh interval (seconds)", "min": 1, "max": 10, "step": 1, "defaultValue": 2 }
+      {
+        "key": "refreshSeconds",
+        "type": "integer",
+        "label": "Refresh interval (seconds)",
+        "min": 1,
+        "max": 10,
+        "step": 1,
+        "defaultValue": 2
+      }
     ]
   }
 }

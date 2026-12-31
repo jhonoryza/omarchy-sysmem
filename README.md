@@ -79,6 +79,7 @@ external dependencies.
 
 ## Changelog
 
+- **1.1.1** — Larger RAM-chip / GPU glyph in the compact bar indicator (matches the size of neighbouring bar icons).
 - **1.1.0** — Compact single-indicator bar (higher of RAM/VRAM %, fixed width
   ~62px, VRAM hidden when unavailable); click popup with RAM/VRAM gauges,
   swap/zram, top 5 processes by RSS and a 60s RAM% sparkline; RAM-chip / GPU

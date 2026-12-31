@@ -293,7 +293,7 @@ BarWidget {
     visible: false
     text: root.ramIcon
     font.family: Style.font.family
-    font.pixelSize: Style.font.bodySmall
+    font.pixelSize: Style.font.heading
   }
 
   Text {
@@ -301,7 +301,7 @@ BarWidget {
     visible: false
     text: root.vramIcon
     font.family: Style.font.family
-    font.pixelSize: Style.font.bodySmall
+    font.pixelSize: Style.font.heading
   }
 
   // ---- horizontal bar: mini level bar + metric icon + percentage ----------
@@ -347,7 +347,7 @@ BarWidget {
       anchors.verticalCenter: parent.verticalCenter
       text: root.activeIcon
       font.family: Style.font.family
-      font.pixelSize: Style.font.bodySmall
+      font.pixelSize: Style.font.heading
       color: root.accentColor
     }
 
@@ -379,7 +379,7 @@ BarWidget {
       Text {
         text: root.ramIcon
         font.family: Style.font.family
-        font.pixelSize: Style.font.caption
+        font.pixelSize: Style.font.body
         color: root.accentColor
         anchors.verticalCenter: parent.verticalCenter
       }
@@ -402,7 +402,7 @@ BarWidget {
       Text {
         text: root.vramIcon
         font.family: Style.font.family
-        font.pixelSize: Style.font.caption
+        font.pixelSize: Style.font.body
         color: root.accentColor
         anchors.verticalCenter: parent.verticalCenter
       }
