@@ -59,6 +59,11 @@ Or manually:
 `/sys/class/drm/card*/device/mem_info_vram_*`). `BarWidget.qml` formats the
 values and colors the level bars. No daemon, no root, no external dependencies.
 
+## Changelog
+
+- **1.0.1** — Fixed bar spacing: width math now measures the real 5px level bar and M/V icon widths, keeping padding symmetric and restoring the M/V labels.
+- **1.0.0** — Initial release: live RAM + AMD VRAM usage in the bar.
+
 ## License
 
 [MIT](LICENSE)

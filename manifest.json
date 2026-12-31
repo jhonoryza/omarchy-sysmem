@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "vm.sysmem",
   "name": "SysMem",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": "jhonoryza",
   "license": "MIT",
   "description": "Live RAM + AMD VRAM usage in the bar",
@@ -22,7 +22,15 @@
       "refreshSeconds": 2
     },
     "schema": [
-      { "key": "refreshSeconds", "type": "integer", "label": "Refresh interval (seconds)", "min": 1, "max": 10, "step": 1, "defaultValue": 2 }
+      {
+        "key": "refreshSeconds",
+        "type": "integer",
+        "label": "Refresh interval (seconds)",
+        "min": 1,
+        "max": 10,
+        "step": 1,
+        "defaultValue": 2
+      }
     ]
   }
 }
